@@ -10,7 +10,7 @@ RigE_F does not automatically fix, generate or modify rigs. Instead, it directs 
 
 ## Current Development Stage
 
-Pre-Alpha v0.10 – Community Edition.
+Pre-Alpha v0.0.5 – Community Edition.
 
 ## Requirements
 
